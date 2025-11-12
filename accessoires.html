@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MobileTech — Accessoires</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="logo" href="index.html">
+        <div class="mark">MT</div>
+        <div>
+          <div style="font-weight:800">MobileTech</div>
+          <div style="font-size:13px;color:var(--muted)">Accessoires officiels</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="iphones.html">iPhones</a>
+        <a href="accessoires.html">Accessoires</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Accessoires</h2>
+      <p class="muted">Coques, chargeurs MagSafe, écouteurs — contactez-nous via WhatsApp pour commander.</p>
+
+      <section class="products" aria-label="Accessoires">
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/7f/79/eb/7f79eb40946e64987220158234c78df4.jpg" alt="AirPods Pro">
+          <h3>AirPods Pro (dernier modèle)</h3>
+          <p class="muted">Réduction active du bruit, audio spatial.</p>
+          <div class="actions">
+            <a class="wh-btn" href="https://wa.me/905521690078" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+            <a href="https://www.apple.com/airpods-pro/" target="_blank" class="muted" style="text-decoration:none;padding:8px;">Voir sur Apple</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://i.pinimg.com/1200x/c9/da/18/c9da18aaff24662174907b1b6111e8be.jpg" alt="MagSafe Charger">
+          <h3>Chargeur MagSafe</h3>
+          <p class="muted">Chargement magnétique rapide et pratique.</p>
+          <div class="actions">
+            <a class="wh-btn" href="https://wa.me/905521690078" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+            <a href="https://www.apple.com/shop/product/mgd74ll/a/magsafe-charger-1-m" target="_blank" class="muted" style="text-decoration:none;padding:8px;">Voir sur Apple</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://i.pinimg.com/1200x/39/10/84/3910843da01b0cca9ced6128c6e1f6ff.jpg" alt="Coque silicone iPhone">
+          <h3>Coques Silicone (MagSafe)</h3>
+          <p class="muted">Protection officielle, compatible MagSafe.</p>
+          <div class="actions">
+            <a class="wh-btn" href="https://wa.me/905521690078" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+            <a href="https://www.apple.com/shop/iphone/accessories/cases-protection" target="_blank" class="muted" style="text-decoration:none;padding:8px;">Voir sur Apple</a>
+          </div>
+        
+        </article>
+
+        <article class="card">
+            <img src="https://i.pinimg.com/736x/39/ac/63/39ac63ed08697f74d29b272034d557c4.jpg" alt="Coque silicone iPhone">
+            <h3> AirPods Max</h3>
+            <p class="muted">Protection officielle, compatible MagSafe.</p>
+            <div class="actions">
+              <a class="wh-btn" href="https://wa.me/905521690078" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+              <a href="https://www.apple.com/shop/iphone/accessories/cases-protection" target="_blank" class="muted" style="text-decoration:none;padding:8px;">Voir sur Apple</a>
+            </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div style="font-weight:700">MobileTech</div>
+        <div class="muted">© <span id="year"></span> MobileTech</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MobileTech — Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="logo" href="index.html">
+        <div class="mark">MT</div>
+        <div>
+          <div style="font-weight:800">MobileTech</div>
+          <div style="font-size:13px;color:var(--muted)">Spécialiste iPhone</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="iphones.html">iPhones</a>
+        <a href="accessoires.html">Accessoires</a>
+        <a class="btn" href="contact.html" onclick="return false;">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap">
+            <div style="flex:1;min-width:220px">
+              <h1>Bienvenue chez MobileTech</h1>
+              <p class="muted">Les derniers iPhones, accessoire d'origine et service rapide. Contactez-nous directement sur WhatsApp pour réserver ou poser des questions.</p>
+              <div style="display:flex;gap:12px;margin-top:12px">
+                <a class="btn" href="iphones.html">Voir tous les iPhones</a>
+                <a style="padding:10px 14px;border-radius:12px;text-decoration:none;border:1px solid #e6e9ef;font-weight:700" href="accessoires.html">Voir accessoires</a>
+              </div>
+            </div>
+
+            <div style="min-width:260px;flex:0 0 320px">
+              <div style="background:linear-gradient(135deg,#fff,#fbfbff);border-radius:12px;padding:18px;box-shadow:var(--shadow);">
+                <div style="display:flex;gap:12px;align-items:center">
+                  <div style="width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;color:white;font-weight:800">MT</div>
+                  <div>
+                    <div style="font-weight:800">MobileTech</div>
+                    <div class="muted" style="font-size:13px">Contact via WhatsApp</div>
+                  </div>
+                </div>
+                <div style="margin-top:12px">
+                  <div class="muted">WhatsApp</div>
+                  <div style="font-weight:700"><a class="wh-btn" href="https://wa.me/905521690078" target="_blank" rel="noopener">Contacter sur WhatsApp</a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 iPhones récents -->
+        <div class="products" aria-label="Derniers iPhones">
+          <article class="card">
+            <img src="https://i.pinimg.com/1200x/5e/ee/af/5eeeaf743ec8b8e4c87fe09f89eec71b.jpg" alt="iPhone 16 Pro — source Apple">
+            <h3>iPhone 16 Pro</h3>
+            <p class="muted">Dernière génération — design titane.</p>
+            <div class="actions">
+              <a class="wh-btn" href="https://wa.me/905521690078" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+              <a href="https://www.apple.com/iphone-16-pro/" target="_blank" class="muted" style="text-decoration:none;padding:8px;">Voir sur Apple</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://i.pinimg.com/736x/13/b6/10/13b610a807293ca62d170ca0a1c34486.jpg" alt="iPhone 15 Pro — source Apple">
+            <h3>iPhone 15 Pro</h3>
+            <p class="muted">Modèle Pro — performance et légèreté.</p>
+            <div class="actions">
+              <a class="wh-btn" href="https://wa.me/905521690078" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+              <a href="https://www.apple.com/iphone-15-pro/" target="_blank" class="muted" style="text-decoration:none;padding:8px;">Voir sur Apple</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://i.pinimg.com/736x/42/a7/1c/42a71c04cb9429c15ab0825f97f31ecd.jpg" alt="iPhone 14 Pro — source Apple">
+            <h3>iPhone 14 Pro</h3>
+            <p class="muted">Toujours d'excellentes performances.</p>
+            <div class="actions">
+              <a class="wh-btn" href="https://wa.me/905521690078" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+              <a href="https://www.apple.com/iphone-14-pro/" target="_blank" class="muted" style="text-decoration:none;padding:8px;">Voir sur Apple</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div style="font-weight:700">MobileTech</div>
+        <div class="muted">© <span id="year"></span> MobileTech — Tous droits réservés</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
